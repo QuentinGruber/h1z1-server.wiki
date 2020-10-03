@@ -1,0 +1,2 @@
+| VEHICLE_ID| CARGO_INFO_ID|
+| - | - |

@@ -1,0 +1,2 @@
+| ID| EFFECT_TYPE| TOOLTIP_STRING_ID| IMAGE_ID| DISPLAY_ORDER| PARAM_1| PARAM_2| PARAM_3|
+| - | - | - | - | - | - | - | - |

@@ -1,0 +1,2 @@
+| ROFILE_ID| STAT_ID| ATTRIBUTE_ID| STAT_TO_ATTRIBUTE_RATI|
+| - | - | - | - |

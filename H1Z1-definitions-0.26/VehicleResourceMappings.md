@@ -1,0 +1,2 @@
+| EHICLE_ID| RESOURCE_INFO_I|
+| - | - |

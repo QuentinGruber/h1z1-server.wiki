@@ -1,0 +1,2 @@
+| PC_STRING_ID| PS3_STRING_ID|
+| - | - |

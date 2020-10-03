@@ -1,0 +1,2 @@
+| PROFILE_ID| FACTION_ID| *SKILL_SET_ID| DISPLAY_INDEX|
+| - | - | - | - |

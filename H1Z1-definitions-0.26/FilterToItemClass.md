@@ -1,0 +1,2 @@
+| ILTER_OPTION_ID| ITEM_CLASS_ID|
+| - | - |

@@ -1,0 +1,4 @@
+| ID| MAX_BRAKE| MAX_HAND_BRAKE| MAX_STEER| WHEEL_FIRST| WHEEL_SECOND| WHEEL_THIRD| WHEEL_FOURTH|
+| - | - | - | - | - | - | - | - |
+| 10| 1700.000000| 0.000000| 40.000000| OffRoaderFrontWheel| | | |
+| 11| 1500.000000| 1700.000000| 0.000000| | OffRoaderRearWheel| | |

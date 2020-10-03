@@ -1,0 +1,2 @@
+| ID| PARENT_CATEGORY_ID| NAME_ID| DESCRIPTION_ID| IMAGE_SET_ID| IMAGE_TINT_ID| TYPE| TYPE_DATA_ID|
+| - | - | - | - | - | - | - | - |

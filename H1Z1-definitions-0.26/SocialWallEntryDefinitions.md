@@ -1,0 +1,2 @@
+| ID| STRING_ID| TYPE_NAME| INTERACTION_TYPE|
+| - | - | - | - |

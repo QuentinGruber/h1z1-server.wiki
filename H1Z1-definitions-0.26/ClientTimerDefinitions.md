@@ -1,0 +1,2 @@
+| NAME| DURATION| IS_TIME_IN_GAME| IS_AUTO_START| IS_AUTO_REPEAT| SCRIPT|
+| - | - | - | - | - | - |

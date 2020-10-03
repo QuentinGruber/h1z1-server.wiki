@@ -1,0 +1,2 @@
+| MENU_TYPE_ID| STRING_ID| IMAGE_SET_ID|
+| - | - | - |

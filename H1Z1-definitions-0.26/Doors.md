@@ -1,0 +1,3 @@
+| ID| EFFECT_ON_OPEN| EFFECT_ON_CLOSE|
+| - | - | - |
+| 2| 5048| 5049|

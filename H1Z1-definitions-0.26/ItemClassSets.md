@@ -1,0 +1,2 @@
+| ITEM_CLASS_SET_ID| *ITEM_CLASS_ID|
+| - | - |

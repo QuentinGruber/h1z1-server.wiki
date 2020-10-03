@@ -1,0 +1,2 @@
+| STAT_SET_ID| STAT_ID| DISPLAY_ORDER|
+| - | - | - |

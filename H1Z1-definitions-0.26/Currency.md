@@ -1,0 +1,5 @@
+| ID| NAME_ID| DESCRIPTION_ID| ICON_ID| MAP_ICON_ID| VALUE_MAX| SCARCITY_VALUE| CONTENT_ID|
+| - | - | - | - | - | - | - | - |
+| 7000| 122| 0| 23| 23| 0| 0| 108|
+| 7001| 123| 0| 2140| 2140| 0| 0| 105|
+| 7002| 124| 0| 8241| 8241| 0| 0| 106|

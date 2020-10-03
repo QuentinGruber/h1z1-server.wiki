@@ -1,0 +1,2 @@
+| ABILITY_CLASS_ID| NAME_ID| DESCRIPTION_ID| ICON_ID|
+| - | - | - | - |

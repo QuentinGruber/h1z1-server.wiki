@@ -1,0 +1,2 @@
+| ID| ITEM_GROUP_ID| PROMOTE_TYPE_ID| IMAGE_ID| STRING_ID|
+| - | - | - | - | - |

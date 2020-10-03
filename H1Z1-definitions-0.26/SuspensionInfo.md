@@ -1,0 +1,4 @@
+| ID| SPRING_FREQUENCY| SPRING_DAMPER_RATIO| SUSPENSION_FIRST| SUSPENSION_SECOND| SUSPENSION_THIRD| SUSPENSION_FOURTH|
+| - | - | - | - | - | - | - |
+| 10| 16.000000| 1.500000| OffRoaderSuspensionFront| | | |
+| 11| 16.000000| 1.500000| OffRoaderSuspensionRear| | | |

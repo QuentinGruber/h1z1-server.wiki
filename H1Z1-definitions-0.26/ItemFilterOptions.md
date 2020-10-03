@@ -1,0 +1,2 @@
+| ID| NAME_ID| HAS_RANGE| VALUE| VALUE_RANGE_START| VALUE_RANGE_END| IS_DEFAULTED_ON|
+| - | - | - | - | - | - | - |

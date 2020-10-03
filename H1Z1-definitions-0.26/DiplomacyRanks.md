@@ -1,0 +1,2 @@
+| RANK| REQUIRED_POINTS| NAME_ID|
+| - | - | - |

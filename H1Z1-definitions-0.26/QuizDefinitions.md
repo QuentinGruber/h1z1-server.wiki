@@ -1,0 +1,2 @@
+| QUIZ_ID| TITLE_STRING_ID| DESCRIPTION_STRING_ID| ICON_ID|
+| - | - | - | - |

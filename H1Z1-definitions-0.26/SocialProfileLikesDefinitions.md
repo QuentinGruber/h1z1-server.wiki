@@ -1,0 +1,2 @@
+| ID| TYPE_NAME_ID| TYPE_NAME| NAME_ID| ICON_ID|
+| - | - | - | - | - |
